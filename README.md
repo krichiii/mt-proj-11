@@ -11,4 +11,5 @@
 - Запустіть термінальну програму і підключітся до відповідного COM-порту
 ## Викорситані джерела
 PSoC Creator 4.4 - https://softwaretools.infineon.com/tools/com.ifx.tb.tool.psoccreator
+
 ST VL53L0X API - https://www.st.com/en/embedded-software/stsw-img005.html#overview
